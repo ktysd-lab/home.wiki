@@ -3,7 +3,7 @@
 <table>
 <tr>
   <td>
-  ![yoshida_tanbo80x60](https://github.com/user-attachments/assets/90d50f31-0fcb-4b06-9456-14fab920b4a0)
+![Image](https://github.com/user-attachments/assets/b088122f-4e5d-4863-a536-af91e77c93fd)
   </td>
   <td>
   教授　吉田 勝俊
