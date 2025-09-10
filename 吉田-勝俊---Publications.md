@@ -47,7 +47,7 @@
 (Impact Factor (JCR):2.618)
 1. Katsutoshi Yoshida, Keijin Sato, Toru Fukuda, Noise-induced Synchronization of Uncoupled Nonlinear Systems, International Journal of Innovative Computing, Information and Control, Vol.1, No.3, (2005-9), pp.325-340.
 1. 福田徹・吉田勝俊・佐藤啓仁・菅又厚，ノイズによる非結合型の同期化制御，電子情報通信学会和文論文誌，J88-A-9, (2005-9), pp.1055-1062．
-【*cの英文再録(selected)】Katsutoshi YOSHIDA, Keijin SATO, Random Invariant Measure of Delayed-Feedback Control Systems, International Journal Series C, Vol.48, No.1, (2005-4), pp.53-59.
+1. 【*cの英文再録(selected)】Katsutoshi YOSHIDA, Keijin SATO, Random Invariant Measure of Delayed-Feedback Control Systems, International Journal Series C, Vol.48, No.1, (2005-4), pp.53-59.
 1. 吉田勝俊・佐藤啓仁, ノイズによる非結合型の同期化制御について, 日本機械学会論文集 (C 編), 70-696, (2004-8), pp.2228-2234.
 1. Katsutoshi YOSHIDA, Keijin SATO, Visualization of Tranfer Characteristics of Eye Movement, JSME International Journal Series C (Bioengineering), Vol.46, No.4, (2003-12), pp.1377-1381.
 1. 渡辺信一・佐藤啓仁・吉田勝俊・関根和行, 時間遅れを含む非線形振動系の等価系とその精度評価, 日本機械学会論文集(C編), 69-682, (2003-6), pp.1514-1521.
@@ -59,20 +59,81 @@
 1. 佐藤啓仁・吉田勝俊・館野学・雨宮靖・池添美代子, カウンタ・ローリングの同定 (カルマン・フィルタによる特徴抽出), 日本機械学会論文集(C編), 66-651, (2000-11), pp.3541-3546.
 1. 【*bの英文再録(selected)】Katsutoshi YOSHIDA, Keijin SATO, and Toru ISHIMURA, Chaotic Behaviors of Nonlinear Vibration System with Stochastic Exitation (Probability Distribution of Local Expansion Rates), JSME International Journal Series C, 42-4, (1999-12), pp.856-864
 1. 吉田勝俊 ・佐藤啓仁, 不規則外乱を受ける非線形振動系のカオス的挙動(スケーリング構造の評価), 日本機械学会論文集 (C 編), 65-632, (1999-4), pp.1305-1312.
-【*b】吉田勝俊 ・佐藤啓仁・石村徹, 不規則外乱を受ける非線形振動系のカオス的挙動 (局所的拡大率の確率分布), 日本機械学会論文集 (C 編), 64-628, (1998-12), pp.4537-4545.
+1. 【*b】吉田勝俊 ・佐藤啓仁・石村徹, 不規則外乱を受ける非線形振動系のカオス的挙動 (局所的拡大率の確率分布), 日本機械学会論文集 (C 編), 64-628, (1998-12), pp.4537-4545.
 1. 吉田勝俊 ・佐藤啓仁・内藤朗, 時間遅れを含む非対称構造型非線形係数励振系の動的挙動 (平均法による 1/2 次分数調波振動の解析), 日本機械学会論文集 (C 編), 64-626, (1998-10), pp.3752-3758.
 1. 吉田勝俊 ・佐藤啓仁, 同期カオスを用いた非線形システムの同定 (自動同期によるパラメトリ ッ ク同定), 日本機械学会論文集 (C 編), 64-625, (1998-9), pp.3369-3374.
-Katsutoshi YOSHIDA and Keijin SATO, Characterization of Reverse Rotation in Chaotic Response of Mechanical Pendulum, Int. J. Non-Linear Mechanics, 33-5, (1998-9), pp.819-828.
+1. Katsutoshi YOSHIDA and Keijin SATO, Characterization of Reverse Rotation in Chaotic Response of Mechanical Pendulum, Int. J. Non-Linear Mechanics, 33-5, (1998-9), pp.819-828.
 (Impact Factor (JCR):2.163)
 1. 【*aの英文再録(selected)】Keijin SATO, Sumio YAMAMOTO, Kazutaka YOKOTA, Katsutoshi YOSHIDA, Takanori OHMORI, Toshihiro AOKI, and Shu KARUBE, Chaotic Behavior in Gear System, JSME International Journal Series C, 41-3, (1998-9), pp.577-582.
 1. 吉田勝俊 ・佐藤啓仁・大芦佳宏, OGY 法によるカオス的挙動の制御について (部分時系列に基づくアプローチ), 日本機械学会論文集 (C 編), 63-616, (1997-12), pp.4278-4282.
 1. Katsutoshi YOSHIDA, Keijin SATO, Sumio YAMAMOTO and Kazutaka YOKOTA, Characterization of Chaotic Vibration without System Equations, Int. J. Non-Linear Mechanics, 32-3, (1997-5), pp.547-562.
 (Impact Factor (JCR):2.163)
 1. 吉田勝俊 ・佐藤啓仁・山本純雄・横田和隆, 非線形振動系におけるカオス的挙動の特徴について (実験的考察), 日本機械学会論文集 (C 編), 62-604, (1996-12), pp.4478-4490.
-【*a】佐藤啓仁・山本純雄・横田和隆・吉田勝俊・大森崇言・青木季博, 歯車系のカオス的挙動について (軸の影響を考慮しない場合), 日本機械学会論文集(C編), 61-584, (1995-4), pp.1417-1422.
+1. 【*a】佐藤啓仁・山本純雄・横田和隆・吉田勝俊・大森崇言・青木季博, 歯車系のカオス的挙動について (軸の影響を考慮しない場合), 日本機械学会論文集(C編), 61-584, (1995-4), pp.1417-1422.
 1. 吉田勝俊 ・佐藤啓仁・山本純雄・横田和隆, 同期カオスを用いた非線形システムの同定 (同期カオス規範の提案), 日本機械学会論文集 (C 編), 60-578, (1994-10), pp.3268-3273.
 1. 佐藤啓仁・山本純雄・吉田勝俊・沖村達男, 非線形振動系におけるカオス的挙動の特徴について (運動方程式が未知なる場合), 日本機械学会論文集(C編), 59-567, (1993-11), pp.3299-3306.
 1. 佐藤啓仁・山本純雄・吉田勝俊・沖村達男・石井弘和, 非線形振動系におけるカオス的挙動の特徴について (統計力学的手法による一考察), 日本機械学会論文集 (C 編), 58-552, (1992-8), pp.2357-2364.
 1. 佐藤啓仁・山本純雄・勝沼歩・南部壮寿・吉田勝俊, 強制外力を受ける係数励振形非線形自励振動系のカオス的挙動, 日本機械学会論文集 (C 編), 58-551, (1992-7), pp.2024-2031.
 
-## 
+## 国際会議論文(査読つき)
+1. Yoshikazu Yamanaka, Takashi Abe, and Katsutoshi Yoshida, ``Modeling of Human Center of Pressure Using a Viscoelastic-Supported Inverted Pendulum,'' Proceedings of The 17th International Conference on Motion and Vibration (MoViC) & The 20 th Asia-Pacific Vibration Conference (APVC), Paper No.7415, Tokyo, Japan, August 2024 (5 pages).
+1. Katsutoshi Yoshida, and Yoshikazu Yamanaka, ``Impulse response of internal mass enclosed by protective structure (presence of penetrant strike),'' Proceedings of The 17th International Conference on Motion and Vibration (MoViC) & The 20 th Asia-Pacific Vibration Conference (APVC), Paper No.7413, Tokyo, Japan, August 2024 (5 pages).
+1. Katsutoshi Yoshida, Yoshikazu Yamanaka, Parameter estimation of a random Duffing-van der Pol system via Fokker-Planck type residual, '''Proceedings of the 53rd ISCIE International Symposium on Stochastic Systems Theory and Its Applications Kusatsu, Oct. 30-31, 2021''', (2022-4), pp.24-28, SSS21Proc_04.pdf.
+1. Katsutoshi Yoshida, Yoshikazu Yamanaka, Three degree-of-freedom stochastic modeling of human-bicycle balance fluctuations, '''Proceedings of the 52nd ISCIE International Symposium on Stochastic Systems Theory and Its Applications Osaka, Oct. 29-30, 2020, Japan''', (2021-3), pp.73-78. file[SSS20-13p.pdf](https://github.com/ktysd/finals/blob/main/pdf/SSS20-13p.pdf)
+1. Katsutoshi Yoshida, Yoshikazu Yamanaka, Parameter Estimation via Fokker-Planck Type Residual: Application to Linear Stationary Random Vibration, The 15th International Conference on Motion and Vibration Control (MoViC2020), December 2020, Japan, (2020-12), Paper ID:10055 (6 pages). file[MoViC2020_10055.pdf](https://github.com/ktysd/finals/blob/main/pdf/MoViC2020_10055.pdf)
+1. Yoshikazu Yamanaka, Katsutoshi Yoshida, Monte Carlo analysis of gathering and scattering behavior generated by gravitational particle swarm algorithm, Proceedings of the 50th ISCIE International Symposium on Stochastic Systems Theory and Its Applications, November 1-2, 2018, Kyoto, Japan, pp.167-171.
+1. Katsutoshi Yoshida, Yoshikazu Yamanaka, Stochastic modeling of nonlinear random vibrations using heavy-tailed mixture distribution, Proceedings of the 50th ISCIE International Symposium on Stochastic Systems Theory and Its Applications, November 1-2, 2018, Kyoto, Japan, pp.13-18.
+1. Shota Sekine, Shigeki Matsumoto and Katsutoshi Yoshida, Improvement of an LUT-based Intelligent Motion Controller by Underestimation of Reachable Sets, Proceedings of 2015 IEEE/SICE International Symposium on System Integration, December 11-13, 2015, Nagoya, Japan, (2015-12), pp.500-505. file[SII15_0065_FI.pdf](http://pub.katzlab.jp/shoko/SII15_0065_FI.pdf)
+1. Shigeki Matsumoto and Katsutoshi Yoshida, Parametric Identification of Stochastic Dynamic Model of Human Visuomotor Tracking Control, Proceedings of 2015 IEEE/SICE International Symposium on System Integration, December 11-13, 2015, Nagoya, Japan, (2015-12), pp.564-568. file[SII15_0049_FI.pdf](http://pub.katzlab.jp/shoko/SII15_0049_FI.pdf)
+1. Katsutoshi Yoshida and Hideki Takamatsu, PSO-based Model Identification of a Full-Scale CVT Drivetrain, Proceedings of 2015 IEEE/SICE International Symposium on System Integration, December 11-13, 2015, Nagoya, Japan, (2015-12), pp.971-976. file[SII15_0062_FI.pdf](http://pub.katzlab.jp/shoko/SII15_0062_FI.pdf)
+1. Katsutoshi Yoshida, Shigeki Matsumoto and Yoichi Matsue, Artificial Wrestling: A Dynamical Formulation of Autonomous Agents Fighting in a Coupled Inverted Pendula Framework, Proceedings of the 12th International Conference on Motion and Vibration Control (MOVIC 2014), August 3-7, 2014, Sapporo, Japan, (2014-8), No.2C11. file[1405.7178](http://arxiv.org/abs/1405.7178)
+1. Shigeki Matsumoto and Katsutoshi Yoshida, The Effect of Visual Feedback on Coupled Balancing Tasks with Artificial Controllers, Proceedings of the 45th ISCIE International Symposium on Stochastic Systems Theory and Its Applications, November 1-2, 2013, Okinawa, Japan, (2014-6), pp.218-225. file[FD3-2.pdf](http://pub.katzlab.jp/shoko/FD3-2.pdf)
+1. Shigeki Matsumoto, Katsutoshi Yoshida, An Experimental Study on Balancing Tasks of Human Subjects in Cooperation with Invisible Artificial Partners, Proceedings of the ASME 2013 Dynamic Systems and Control Conference, October 21-23, 2013, Palo Alto, California, USA, (2013-10), pp.911-919. file[DSCC2013-3857.pdf](http://pub.katzlab.jp/shoko/DSCC2013-3857.pdf)
+1. Shigeki Matsumoto, Katsutoshi Yoshida and Atsushi Higeta, An Experimental Study on Coupled Balancing Tasks between Human Subjects and Artificial Controllers, Proceedings of the 44th ISCIE International Symposium on Stochastic Systems Theory and Its Applications, November 1-2, 2012, Tokyo, Japan, (2013-6), pp.230-235. file[SSS2012_TC2-2.pdf](http://pub.katzlab.jp/shoko/SSS2012_TC2-2.pdf)
+1. Atsushi Higeta, Yoshida Katsutoshi, Shinichi Watanabe and Aki Nakatsuka, Psychological Measurement of Coupled Human Balancing Tasks, Proceedings of the 2011 IEEE/SICE International Symposium on System Integration, December 20-22, 2011, Kyoto, (2011-12), No.C9-3 (CD-ROM). file[SII2011-C9-3.pdf](http://pub.katzlab.jp/shoko/SII2011-C9-3.pdf)
+1. Katsutoshi Yoshida, Toward Stochastic Explanation of Neutrally Stable Delayed Feedback Model of Human Balance Control, Proceedings of 42th International Symposium on Stochastic System Theory and its Applications, November 26-27, 2010, Okayama, Japan, (2011-5), pp.244-249. file[ISCIE_SSS10_244-249.pdf](http://pub.katzlab.jp/shoko/ISCIE_SSS10_244-249.pdf)
+1. Katsutoshi Yoshida and Atsushi Higeta, Coupling Effects in Human Balancing Tasks, Proceedings of 40th International Symposium on Stochastic System Theory and its Applications, November 14-15, 2008, Kyoto, Japan, (2009-5), pp.264-269.
+1. Katsutoshi Yoshida and Yusuke Nishizawa, Bifurcation Analysis of Noise-induced Synchronization, Proceedings of 39th International Symposium on Stochastic System Theory and its Applications, November 8-9, 2007, Saga, Japan, (2008-6), pp.50-54.
+1. Katsutoshi YOSHIDA, Kohju KASAHARA and Shinichi WATANABE, Dynamic Behavior of Variable Stroke Swash Plate Mechanism, Proceedings of 12th ASIA PACIFIC VIBRATION CONFERENCE, August 6th - 9th, 2007, Sapporo, Japan, (2007-8), Paper No.84(CD-ROM). file[APVC2009_84.pdf](http://pub.katzlab.jp/shoko/APVC2009_84.pdf)
+1. Hirohisa Oneda, Keijin Sato, Katsutoshi Yoshida, Tatsuo Soutome, Shu Karube and Sumio Yamamoto, The Time-evolution of Dynamic Behavior in a Cutting Model using Pullback, Proceedings of 38th International Symposium on Stochastic System Theory and its Applications, November 9-10, 2006, Suwa, Japan, (2007-6), pp.13-18.
+1. Katsutoshi Yoshida and Yusuke Nishizawa, Convergence Property of Noise-induced Synchronization, Proceedings of 38th International Symposium on Stochastic System Theory and its Applications, November 9-10, 2006, Suwa, Japan, (2007-6), pp.7-12.
+1. Katsutoshi Yoshida, Keijin Sato, Noise-induced Synchronization of Uncoupled Nonlinear Systems, Proceedings of 36th International Symposium on Stochastic System Theory and its Applications, November 3-4, 2004, Saitama, Japan, (2005-6), pp.44-49.
+1. Katsutoshi Yoshida, Keijin Sato, Stochastic Aspect of Noise-induced Synchronization, International Symposium on Nonlinear Theory and its Applications, November 29 - December 3, 2004, Fukuoka, Japan, (2004-11), pp457-460.
+1. Katsutoshi YOSHIDA, Keijin SATO, Stochastic Synchronization in Self-Excited Systems, Proceedings of 34rd ISCIE international Symposium on Stochastic Systems Theory and its Applications, October 31-November 1, 2002, Fukuoka, Japan, (2003), pp.258-263.
+1. Katsutoshi YOSHIDA, Keijin SATO, Noise-induced Chaotic Bifurcations of Random Attractors, Proceedings of 33rd ISCIE international Symposium on Stochastic Systems Theory and its Applications, October 29-30, 2001, Tochigi, Japan, (2002), pp.145-148.
+1. Katsutoshi YOSHIDA, Keijin SATO, Nonchaotic Behavior in Nonlinear Vibration System With Stochastic Excitation, Proceedings of second international conference on Control of Oscillations and Chaos, July 5-7, St. Petersburg, Russia, 2 of 3, (2000-7), pp.350-355.
+
+## 国際会議論文(査読無し)
+1. Keishi Sato, Yoshikazu Yamanaka, Katsutoshi Yoshida, Identification of single degree-of-freedom fluctuation model of human bicycle balance, Proceedings of The Twenty-Fourth International Symposium on Artificial Life and Robotics 2019, January 23-25, B-Con PLAZA, Beppu, JAPAN, (2019), pp.326-330.
+1. Katsutoshi Yoshida, Yoshikazu Yamanaka, Improving controller performance for modeling two individuals artificial wrestling by underestimating basins of attraction, Proceedings of The Twenty-Fourth International Symposium on Artificial Life and Robotics 2019, January 23-25, B-Con PLAZA, Beppu, JAPAN, (2019), pp.583-588.
+1. Yoshikazu Yamanaka, Shigeki Matsumoto, Katsutoshi Yoshida, Dynamic stability analysis on human controller model in cooperation with human operator, Proceedings of The Twenty-Fourth International Symposium on Artificial Life and Robotics 2019, January 23-25, B-Con PLAZA, Beppu, JAPAN, (2019), pp.169-171.
+1. Masayori Maruya, Shigeki Matsumoto, Katsutoshi Yoshida, Stochastic stability analysis on human controller model of visuomotor tracking task, Proceedings of The Twenty-Second International Symposium on Artificial Life and Robotics 2017, January 19-21, B-Con PLAZA, Beppu, JAPAN, (2017), pp.235-240. file[PDF](https://drive.google.com/open?id=1rZCqRVURxVw9H46iqqF2uv2yHrmiRo57)
+
+## 受賞等
+- 2002年度 日本機械学会賞 奨励賞（研究）
+
+## 特許
+- 脳科学検査システム, 特願2010-227598(2010年10月7日出願), 特開2012-083426(2012年4月26日公開).
+- 眼球動特性の測定方法およびその装置, 特許第3718156号(2005年9月9日登録，2009年6月3日閉鎖登録).
+
+## 共同研究
+- 2007～2024年度 トヨタ自動車株式会社，車両の非線形力学とドライバビリティーに関する研究，代表　
+- 2004～2009年度 カルソニックカンセイ株式会社，可変容量コンプレッサーの振動メカニズムの研究，代表
+
+## 外部資金等
+1. 2021～2023年度 基盤研究(B) 代表 《内定》
+<br/>重心動揺検査を刷新するモデルベース特性パラメータの構築 [(21H01270)](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-21H01270/).
+1. 2018～2020年度 基盤研究(B) 代表
+<br/>自転車走行のふらつきを予測する数理モデルの構築とパラメータ同定 [(18H01391)](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-18H01391/).
+1. 2017～2019年度 基盤研究(B) 分担
+<br/>三次元橈骨遠位端骨折変形治癒による前腕回旋制限の数値シミュレーション [(17H01811)](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-17H01811/).
+1. 2009～2011年度 基盤研究(C) 代表
+<br/>機械的な競争モデルの構成とその応用 [(21560231)](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-21560231/).
+1. 2002～2004年度 基盤研究(B) 分担,
+<br/>超音波切削系における最適制御装置の開発 [(14350116)](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-14350116/)
+1. 2000～2001年度 基盤研究(C) 分担
+<br/>「時間遅れを含む機械振動系におけるカオスとその制御」 [(12650224)](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-12650224/).
+1. 1999～2000年度 基盤研究(C) 代表
+<br/>機械振動系におけるカオスとノイズの相互作用 [(11650241)](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-11650241/).
+1. 1997～1998年度 奨励研究(A) 代表
+<br/>機械振動系におけるカオスのモデリングと制御 [(09750248)](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-09750248/).
