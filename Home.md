@@ -17,7 +17,7 @@
 - 自動車は，正門の守衛所で入構許可を取得します．バイク置場も守衛所付近です．
 
 ## 連絡先
-- 吉田 勝俊 <yoshidak(at)katzlab.jp>
-- 山仲 芳和 <yyamanaka(at)katzlab.jp>
+- 吉田 勝俊 <yoshidak(at)cc.utsunomiya-u.ac.jp>
+- 山仲 芳和 <yyamanaka(at)cc.utsunomiya-u.ac.jp>
 <!-- - 関川 宗久 <sekikawa(at)cc.utsunomiya-u.ac.jp> -->
 ※(at)を半角＠に置き換えてください。
