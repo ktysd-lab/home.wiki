@@ -17,11 +17,10 @@
   - 2007.4 宇都宮大学 准教授
   - 2012.5 宇都宮大学 教授
 - 受賞
-  - 2003.4 日本機械学会賞 奨励賞(研究)
-，不規則外乱を受ける非線形振動系のカオス的挙動の研究
+  - 2003.4 日本機械学会賞 奨励賞(研究)，不規則外乱を受ける非線形振動系のカオス的挙動の研究
 
-[>>業績一覧](http://www.katzlab.jp/lab/index.php?%B5%C8%C5%C4%20%BE%A1%BD%D3%2FPublications)
+[[>>業績一覧|Publications-Yoshida]]
+<br/>[>>紹介記事(外部サイト)](http://www.hpc.co.jp/interview16_utsunomiya.html)
 
-[>>研究指導経歴](http://www.katzlab.jp/lab/index.php?%B5%C8%C5%C4%20%BE%A1%BD%D3%2F%B8%A6%B5%E6%BB%D8%C6%B3%B7%D0%CE%F2)
+<!--[>>研究指導経歴](http://www.katzlab.jp/lab/index.php?%B5%C8%C5%C4%20%BE%A1%BD%D3%2F%B8%A6%B5%E6%BB%D8%C6%B3%B7%D0%CE%F2)-->
 
-[>>紹介記事(外部サイト)](http://www.hpc.co.jp/interview16_utsunomiya.html)
