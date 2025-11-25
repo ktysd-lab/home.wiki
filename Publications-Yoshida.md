@@ -1,6 +1,8 @@
-# 業績一覧　吉田勝俊
+### 吉田 勝俊
+宇都宮大学教授 循環生産研究部門
+<br/>(機械システム工学コース，機械知能工学プログラム，先端工学システムデザインプログラム）
 
-## 著書
+#### 著書
 1. [ガチャではじめる確率論入門－確率空間からカルマンフィルタまで, Kindle版(2019-9); ペーパーバック(2020-02).](http://edu.katzlab.jp/books/pb/)
 2. [サポートサイト（プログラム例のダウンロード他）](https://github.com/ktysd/prob-tut)
 3. [動的システム入門 － 続・振動論と制御理論 〔工学系の数学入門〕, 日本評論社, (2013-4).](http://www.amazon.co.jp/exec/obidos/ASIN/4535786879)
@@ -9,7 +11,7 @@
 6. [解くための材料力学 〔工学系の数学入門〕, 日本評論社, (2003-9).](http://edu.katzlab.jp/books/tz/)
 7. [サポートサイト（PDF公開中）](http://edu.katzlab.jp/books/tz)
 
-## 学協会誌論文(査読つき)
+#### 学協会誌論文(査読つき)
 1. Yoshida Katsutoshi and Yamanaka Yoshikazu, ``Nonlinear stochastic parameter estimation of a random Duﬃng-van der Pol oscillator using Fokker-Planck type residual,'' Transactions of the Institute of Systems, Control and Information Engineers (ISCIE), vol.36, no.5, (2023-5), pp.130-135. https://cir.nii.ac.jp/crid/1520577685339667840
 1. Yoshida Katsutoshi, Ito Mikinori, Kaido Hayate, and Yamanaka Yoshikazu, Three degree-of-freedom modeling of the random fluctuation arising in human-bicycle balance, Transactions of the Institute of Systems, Control and Information Engineers, Vol.34, No.11, (2021-11), pp. in printing
 1. Yoshikazu Yamanaka and Katsutoshi Yoshida, Simple gravitational particle swarm algorithm for multimodal optimization problems, PLoS ONE, 16(3): e0248470, (2021-3). https://doi.org/10.1371/journal.pone.0248470
@@ -77,7 +79,7 @@
 1. 佐藤啓仁・山本純雄・吉田勝俊・沖村達男・石井弘和, 非線形振動系におけるカオス的挙動の特徴について (統計力学的手法による一考察), 日本機械学会論文集 (C 編), 58-552, (1992-8), pp.2357-2364.
 1. 佐藤啓仁・山本純雄・勝沼歩・南部壮寿・吉田勝俊, 強制外力を受ける係数励振形非線形自励振動系のカオス的挙動, 日本機械学会論文集 (C 編), 58-551, (1992-7), pp.2024-2031.
 
-## 国際会議論文(査読つき)
+#### 国際会議論文(査読つき)
 1. Yoshikazu Yamanaka, Takashi Abe, and Katsutoshi Yoshida, ``Modeling of Human Center of Pressure Using a Viscoelastic-Supported Inverted Pendulum,'' Proceedings of The 17th International Conference on Motion and Vibration (MoViC) & The 20 th Asia-Pacific Vibration Conference (APVC), Paper No.7415, Tokyo, Japan, August 2024 (5 pages).
 1. Katsutoshi Yoshida, and Yoshikazu Yamanaka, ``Impulse response of internal mass enclosed by protective structure (presence of penetrant strike),'' Proceedings of The 17th International Conference on Motion and Vibration (MoViC) & The 20 th Asia-Pacific Vibration Conference (APVC), Paper No.7413, Tokyo, Japan, August 2024 (5 pages).
 1. Katsutoshi Yoshida, Yoshikazu Yamanaka, Parameter estimation of a random Duffing-van der Pol system via Fokker-Planck type residual, '''Proceedings of the 53rd ISCIE International Symposium on Stochastic Systems Theory and Its Applications Kusatsu, Oct. 30-31, 2021''', (2022-4), pp.24-28, SSS21Proc_04.pdf.
@@ -105,24 +107,24 @@
 1. Katsutoshi YOSHIDA, Keijin SATO, Noise-induced Chaotic Bifurcations of Random Attractors, Proceedings of 33rd ISCIE international Symposium on Stochastic Systems Theory and its Applications, October 29-30, 2001, Tochigi, Japan, (2002), pp.145-148.
 1. Katsutoshi YOSHIDA, Keijin SATO, Nonchaotic Behavior in Nonlinear Vibration System With Stochastic Excitation, Proceedings of second international conference on Control of Oscillations and Chaos, July 5-7, St. Petersburg, Russia, 2 of 3, (2000-7), pp.350-355.
 
-## 国際会議論文(査読無し)
+#### 国際会議論文(査読無し)
 1. Keishi Sato, Yoshikazu Yamanaka, Katsutoshi Yoshida, Identification of single degree-of-freedom fluctuation model of human bicycle balance, Proceedings of The Twenty-Fourth International Symposium on Artificial Life and Robotics 2019, January 23-25, B-Con PLAZA, Beppu, JAPAN, (2019), pp.326-330.
 1. Katsutoshi Yoshida, Yoshikazu Yamanaka, Improving controller performance for modeling two individuals artificial wrestling by underestimating basins of attraction, Proceedings of The Twenty-Fourth International Symposium on Artificial Life and Robotics 2019, January 23-25, B-Con PLAZA, Beppu, JAPAN, (2019), pp.583-588.
 1. Yoshikazu Yamanaka, Shigeki Matsumoto, Katsutoshi Yoshida, Dynamic stability analysis on human controller model in cooperation with human operator, Proceedings of The Twenty-Fourth International Symposium on Artificial Life and Robotics 2019, January 23-25, B-Con PLAZA, Beppu, JAPAN, (2019), pp.169-171.
 1. Masayori Maruya, Shigeki Matsumoto, Katsutoshi Yoshida, Stochastic stability analysis on human controller model of visuomotor tracking task, Proceedings of The Twenty-Second International Symposium on Artificial Life and Robotics 2017, January 19-21, B-Con PLAZA, Beppu, JAPAN, (2017), pp.235-240. file[PDF](https://drive.google.com/open?id=1rZCqRVURxVw9H46iqqF2uv2yHrmiRo57)
 
-## 受賞等
+#### 受賞等
 - 2002年度 日本機械学会賞 奨励賞（研究）
 
-## 特許
+#### 特許
 - 脳科学検査システム, 特願2010-227598(2010年10月7日出願), 特開2012-083426(2012年4月26日公開).
 - 眼球動特性の測定方法およびその装置, 特許第3718156号(2005年9月9日登録，2009年6月3日閉鎖登録).
 
-## 共同研究
+#### 共同研究
 - 2007～2024年度 トヨタ自動車株式会社，車両の非線形力学とドライバビリティーに関する研究，代表　
 - 2004～2009年度 カルソニックカンセイ株式会社，可変容量コンプレッサーの振動メカニズムの研究，代表
 
-## 外部資金等
+#### 外部資金等
 1. 2021～2023年度 基盤研究(B) 代表 《内定》
 <br/>重心動揺検査を刷新するモデルベース特性パラメータの構築 [(21H01270)](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-21H01270/).
 1. 2018～2020年度 基盤研究(B) 代表
