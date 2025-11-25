@@ -1,0 +1,9 @@
+- [[Home|home]]
+- People:
+  - [[Biography Yoshida|Biography-Yoshida]]
+  - [[Biography Yamanaka|Biography-Yamanaka]]
+  - [[Students|Students-2025]]
+  - [[Collaborators|Collaborators]]
+- Publications:
+  - [[Publications Yoshida|Publications-Yoshida]]
+  - [[Publications Yamanaka|Publications-Yamanaka]]
