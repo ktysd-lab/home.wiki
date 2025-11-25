@@ -6,7 +6,7 @@
 
 - 学歴
   - 1986.3 [埼玉県立春日部高等学校](http://www.kasukabe-h.spec.ed.jp/) 卒業
-  - 1991.3 [宇都宮大学工学部精密工学科](http://www.utsunomiya-u.ac.jp/outline/history.html) 卒業
+  - 1991.3 [宇都宮大学工学部精密工学科](https://www.utsunomiya-u.ac.jp/outline/history.php) 卒業
   - 1993.3 宇都宮大学大学院工学研究科修士課程精密工学専攻 修了
   - 1996.3 宇都宮大学大学院工学研究科博士後期課程生産・情報工学専攻 修了
   - 1996.3 博士(工学) (宇都宮大学 博第28号)
