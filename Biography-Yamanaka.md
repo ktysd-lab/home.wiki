@@ -1,9 +1,10 @@
 *** 
 ![](https://github.com/user-attachments/assets/cf6994e7-94c3-47f6-b756-b980a2319034)
 
-山仲 芳和
+## 山仲 芳和, Yoshikazu Yamanaka
 
-宇都宮大学大学院 工学研究科 助教
+宇都宮大学大学院 工学研究科 助教,
+Assistant Professor, Ph.D. Utsunomiya Univ.
 
 <yyamanaka(at)katzlab.jp>, <yyamanaka(at)cc.utsunomiya-u.ac.jp>
 ***
