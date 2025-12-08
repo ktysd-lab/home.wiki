@@ -8,7 +8,7 @@
 
 ![Image](https://github.com/user-attachments/assets/bbfb8281-c29b-4dde-b77e-c83c3161837c)
 山仲 芳和 助教
-(業績) (略歴)
+([[業績|Publications-Yamanaka]]) ([[略歴|Biography-Yamanaka]])
 
 ## アクセス
 - 〒321-8585 宇都宮市陽東7-1-2 宇都宮大学陽東キャンパス [[Google Map](https://maps.app.goo.gl/YS8cStCnaSoMhAGC7)]
