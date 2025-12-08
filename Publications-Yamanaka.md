@@ -170,16 +170,3 @@
 1. 2017-2018年度 (研究活動スタート支援, 代表), 部分同期に基づいて探索群を創発するカオス力学結合系による動的最適化問題の解法
 
 1. 2014年度 ( 長岡技術科学大学協力会 平成26年産業連携事業への助成, 代表), リアルタイム処理を目指した群知能最適化の回路実装に関する研究
-
-
-# 受賞 / Award
-
-1. 2016.11 Y. Yamanaka, Finalist of NOLTA 2016 Best Student Paper Award, title: "Tracking optima in dynamical problems by a chaotic population based optimizer"
-
-1. 2016年10月 山仲 芳和, 2016年電子情報通信学会 NOLTAソサイエティ大会 奨励賞, 論文名: "カオス力学系に基づく多点探索型手法による最適解追跡", http://www.ieice.org/nolta/society_conf/2016/award.html
-
-1. 2015年10月 山仲 芳和, 電子情報通信学会信越支部 学生奨励賞
-
-1. 2015年3月 山仲 芳和, 長岡技術科学大学 電気系学術論文賞
-
-1. 2014年12月 山仲 芳和, 坪根 正, 電子情報通信学会 非線形問題研究会 平成25年度発表奨励賞, 論文名: "カオスダイナミクスに従う粒子群による最適化手法について"， http://www.ieice.org/nolta/nlp/awards/index.html
