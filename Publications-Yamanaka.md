@@ -74,7 +74,9 @@
 1. Yoshikazu Yamanaka and Tadashi Tsubone, ``A Basic Concept of Particle Swarm Optimization based on Chaos Spike Oscillator,'' The 2012 IEEE Workshop on Nonlinear Circuit Networks (NCN'12), pp.20-23, Tokushima, Japan, Dec. 2012.
 
 1. Yoshikazu Yamanaka and Tadashi Tsubone, ``A Basic Study on Particle Swarm Optimization Based on Chaotic Spike Oscillator Dynamics,'' The 19th International Conference on Neural Information Processing (ICONIP2012), pp.199-207, Doha, Qatar, Nov. 2012.
-査読なし国際会議論文 / Non-refereed conference papers
+
+
+## 査読なし国際会議論文 / Non-refereed conference papers
 
 1. Yoshikazu Yamanaka, ``Investigating Initial Velocity Settings to Improve Early Stage Search Eﬃciency in GPSA,'' The 2024 International Symposium on Nonlinear Theory and its Applications (NOLTA'24), p.269, Ha Long Bay, Vietnam, Dec. 2024.
 
