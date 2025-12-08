@@ -5,7 +5,7 @@
 
 宇都宮大学大学院 工学研究科 助教
 
-<yyamanaka(at)cc.utsunomiya-u.ac.jp>
+<yyamanaka(at)katzlab.jp>, <yyamanaka(at)cc.utsunomiya-u.ac.jp>
 ***
 
 # 学歴
