@@ -1,4 +1,7 @@
-システム力学研究室＠宇都宮大学へようこそ！
+<sup>※ www.katzlab.jp からリダイレクトされました</sup>
+
+システム力学研究室＠宇都宮大学へようこそ！ 
+
 
 ## 教員
 ![Image](https://github.com/user-attachments/assets/b088122f-4e5d-4863-a536-af91e77c93fd)
