@@ -1,5 +1,6 @@
-システム力学研究室（宇都宮大学工学部機械システム工学コース）へようこそ！
+> http://www.katzlab.jp からリダイレクトされました
 
+# システム力学研究室へようこそ！
 
 ## 教員
 ![Image](https://github.com/user-attachments/assets/b088122f-4e5d-4863-a536-af91e77c93fd)
