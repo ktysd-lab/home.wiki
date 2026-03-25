@@ -2,7 +2,7 @@
 - People:
   - [[Biography Yoshida|Biography-Yoshida]]
   - [[Biography Yamanaka|Biography-Yamanaka]]
-  - [[Students|Students-2025]]
+  - [[Students|Students-2026]]
   - [[Collaborators|Collaborators]]
 - Publications:
   - [[Publications Yoshida|Publications-Yoshida]]
