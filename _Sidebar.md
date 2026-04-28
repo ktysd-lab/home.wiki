@@ -8,5 +8,5 @@
   - [[Publications Yoshida|Publications-Yoshida]]
   - [[Publications Yamanaka|Publications-Yamanaka]]
 - *Lab Members Only (Private)*:
-  - [新人教育](https://github.com/ktysd-lab/Freshman)
-  - [定例](https://github.com/ktysd-lab/TEI_REI)
+  - &raquo;[新人教育](https://github.com/ktysd-lab/Freshman)
+  - &raquo;[定例](https://github.com/ktysd-lab/TEI_REI)
